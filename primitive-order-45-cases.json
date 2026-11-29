@@ -1,0 +1,324 @@
+{
+  "cases": 45,
+  "exact_order_cases": 27,
+  "reordered_non_overlapping_cases": 18,
+  "max_overlapping_pairs_in_case": 63645,
+  "total_overlapping_inversions": 0,
+  "per_case": [
+    {
+      "case": "1000-budget10-appear-half",
+      "quads": 1168,
+      "exact_order": false,
+      "overlapping_pairs": 202,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-budget10-hover",
+      "quads": 1694,
+      "exact_order": false,
+      "overlapping_pairs": 679,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-budget10-redraw",
+      "quads": 1668,
+      "exact_order": false,
+      "overlapping_pairs": 412,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-budget10-resize",
+      "quads": 2656,
+      "exact_order": false,
+      "overlapping_pairs": 1493,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-budget10-update",
+      "quads": 1668,
+      "exact_order": false,
+      "overlapping_pairs": 412,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-none-appear-half",
+      "quads": 500,
+      "exact_order": true,
+      "overlapping_pairs": 0,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-none-hover",
+      "quads": 1026,
+      "exact_order": true,
+      "overlapping_pairs": 191,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-none-redraw",
+      "quads": 1000,
+      "exact_order": true,
+      "overlapping_pairs": 0,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-none-resize",
+      "quads": 1960,
+      "exact_order": true,
+      "overlapping_pairs": 960,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-none-update",
+      "quads": 1000,
+      "exact_order": true,
+      "overlapping_pairs": 0,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-story5-appear-half",
+      "quads": 1168,
+      "exact_order": false,
+      "overlapping_pairs": 202,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-story5-hover",
+      "quads": 1694,
+      "exact_order": false,
+      "overlapping_pairs": 679,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-story5-redraw",
+      "quads": 1668,
+      "exact_order": false,
+      "overlapping_pairs": 412,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-story5-resize",
+      "quads": 2656,
+      "exact_order": false,
+      "overlapping_pairs": 1493,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "1000-story5-update",
+      "quads": 1668,
+      "exact_order": false,
+      "overlapping_pairs": 412,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-budget10-appear-half",
+      "quads": 6671,
+      "exact_order": true,
+      "overlapping_pairs": 30773,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-budget10-hover",
+      "quads": 12693,
+      "exact_order": true,
+      "overlapping_pairs": 63645,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-budget10-redraw",
+      "quads": 12668,
+      "exact_order": true,
+      "overlapping_pairs": 61534,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-budget10-resize",
+      "quads": 11656,
+      "exact_order": true,
+      "overlapping_pairs": 54115,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-budget10-update",
+      "quads": 12668,
+      "exact_order": true,
+      "overlapping_pairs": 61534,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-none-appear-half",
+      "quads": 6003,
+      "exact_order": true,
+      "overlapping_pairs": 28391,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-none-hover",
+      "quads": 12025,
+      "exact_order": true,
+      "overlapping_pairs": 58579,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-none-redraw",
+      "quads": 12000,
+      "exact_order": true,
+      "overlapping_pairs": 56760,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-none-resize",
+      "quads": 10960,
+      "exact_order": true,
+      "overlapping_pairs": 49408,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-none-update",
+      "quads": 12000,
+      "exact_order": true,
+      "overlapping_pairs": 56760,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-story5-appear-half",
+      "quads": 6671,
+      "exact_order": true,
+      "overlapping_pairs": 30773,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-story5-hover",
+      "quads": 12693,
+      "exact_order": true,
+      "overlapping_pairs": 63645,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-story5-redraw",
+      "quads": 12668,
+      "exact_order": true,
+      "overlapping_pairs": 61534,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-story5-resize",
+      "quads": 11656,
+      "exact_order": true,
+      "overlapping_pairs": 54115,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "10000-story5-update",
+      "quads": 12668,
+      "exact_order": true,
+      "overlapping_pairs": 61534,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-budget10-appear-half",
+      "quads": 708,
+      "exact_order": true,
+      "overlapping_pairs": 37,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-budget10-hover",
+      "quads": 774,
+      "exact_order": false,
+      "overlapping_pairs": 174,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-budget10-redraw",
+      "quads": 748,
+      "exact_order": false,
+      "overlapping_pairs": 65,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-budget10-resize",
+      "quads": 776,
+      "exact_order": false,
+      "overlapping_pairs": 66,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-budget10-update",
+      "quads": 748,
+      "exact_order": false,
+      "overlapping_pairs": 65,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-none-appear-half",
+      "quads": 40,
+      "exact_order": true,
+      "overlapping_pairs": 20,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-none-hover",
+      "quads": 106,
+      "exact_order": true,
+      "overlapping_pairs": 83,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-none-redraw",
+      "quads": 80,
+      "exact_order": true,
+      "overlapping_pairs": 40,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-none-resize",
+      "quads": 80,
+      "exact_order": true,
+      "overlapping_pairs": 40,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-none-update",
+      "quads": 80,
+      "exact_order": true,
+      "overlapping_pairs": 40,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-story5-appear-half",
+      "quads": 708,
+      "exact_order": true,
+      "overlapping_pairs": 37,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-story5-hover",
+      "quads": 774,
+      "exact_order": false,
+      "overlapping_pairs": 174,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-story5-redraw",
+      "quads": 748,
+      "exact_order": false,
+      "overlapping_pairs": 65,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-story5-resize",
+      "quads": 776,
+      "exact_order": false,
+      "overlapping_pairs": 66,
+      "overlapping_inversions": 0
+    },
+    {
+      "case": "40-story5-update",
+      "quads": 748,
+      "exact_order": false,
+      "overlapping_pairs": 65,
+      "overlapping_inversions": 0
+    }
+  ]
+}

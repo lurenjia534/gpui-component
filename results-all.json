@@ -1,0 +1,294 @@
+{
+  "equiv_4206_default": {
+    "backend": "default",
+    "cases": 60,
+    "frames_compared": 1440,
+    "dynamic_cases": 44,
+    "identical": true
+  },
+  "equiv_4206_fast": {
+    "backend": "fast",
+    "cases": 60,
+    "frames_compared": 1440,
+    "dynamic_cases": 44,
+    "identical": true
+  },
+  "timing_4206_fast": {
+    "main-fast:1000:redraw": {
+      "median_ms": 0.128,
+      "runs_ms": [
+        0.128,
+        0.127,
+        0.128,
+        0.13,
+        0.131
+      ]
+    },
+    "main-fast:1000:hover": {
+      "median_ms": 0.145,
+      "runs_ms": [
+        0.145,
+        0.145,
+        0.141,
+        0.146,
+        0.148
+      ]
+    },
+    "main-fast:10000:redraw": {
+      "median_ms": 0.898,
+      "runs_ms": [
+        0.894,
+        0.898,
+        0.908,
+        0.893,
+        0.921
+      ]
+    },
+    "main-fast:10000:hover": {
+      "median_ms": 1.299,
+      "runs_ms": [
+        1.269,
+        1.299,
+        1.282,
+        1.349,
+        1.323
+      ]
+    },
+    "x4206-fast:1000:redraw": {
+      "median_ms": 0.127,
+      "runs_ms": [
+        0.132,
+        0.126,
+        0.13,
+        0.124,
+        0.127
+      ]
+    },
+    "x4206-fast:1000:hover": {
+      "median_ms": 0.143,
+      "runs_ms": [
+        0.142,
+        0.143,
+        0.144,
+        0.147,
+        0.141
+      ]
+    },
+    "x4206-fast:10000:redraw": {
+      "median_ms": 0.887,
+      "runs_ms": [
+        0.893,
+        0.873,
+        0.887,
+        0.893,
+        0.885
+      ]
+    },
+    "x4206-fast:10000:hover": {
+      "median_ms": 1.267,
+      "runs_ms": [
+        1.3,
+        1.259,
+        1.252,
+        1.272,
+        1.267
+      ]
+    }
+  },
+  "timing_4207_fast": {
+    "main-fast:1000:redraw": {
+      "median_ms": 0.129,
+      "runs_ms": [
+        0.128,
+        0.13,
+        0.129,
+        0.129,
+        0.132
+      ]
+    },
+    "main-fast:1000:hover": {
+      "median_ms": 0.145,
+      "runs_ms": [
+        0.145,
+        0.143,
+        0.143,
+        0.145,
+        0.147
+      ]
+    },
+    "main-fast:10000:redraw": {
+      "median_ms": 0.901,
+      "runs_ms": [
+        0.901,
+        0.873,
+        0.906,
+        0.893,
+        0.923
+      ]
+    },
+    "main-fast:10000:hover": {
+      "median_ms": 1.314,
+      "runs_ms": [
+        1.322,
+        1.311,
+        1.307,
+        1.314,
+        1.377
+      ]
+    },
+    "layer-fast:1000:redraw": {
+      "median_ms": 0.09,
+      "runs_ms": [
+        0.088,
+        0.09,
+        0.09,
+        0.091,
+        0.09
+      ]
+    },
+    "layer-fast:1000:hover": {
+      "median_ms": 0.1,
+      "runs_ms": [
+        0.1,
+        0.098,
+        0.1,
+        0.102,
+        0.1
+      ]
+    },
+    "layer-fast:10000:redraw": {
+      "median_ms": 0.567,
+      "runs_ms": [
+        0.57,
+        0.562,
+        0.562,
+        0.567,
+        0.571
+      ]
+    },
+    "layer-fast:10000:hover": {
+      "median_ms": 0.568,
+      "runs_ms": [
+        0.57,
+        0.558,
+        0.575,
+        0.568,
+        0.554
+      ]
+    }
+  },
+  "timing_4206_default": {
+    "main-default:10000:redraw": {
+      "median_ms": 9.621,
+      "runs_ms": [
+        9.621,
+        9.637,
+        9.544
+      ]
+    },
+    "main-default:10000:hover": {
+      "median_ms": 10.545,
+      "runs_ms": [
+        10.545,
+        10.502,
+        10.577
+      ]
+    },
+    "x4206-default:10000:redraw": {
+      "median_ms": 9.614,
+      "runs_ms": [
+        9.665,
+        9.52,
+        9.614
+      ]
+    },
+    "x4206-default:10000:hover": {
+      "median_ms": 9.61,
+      "runs_ms": [
+        9.61,
+        9.845,
+        9.496
+      ]
+    }
+  },
+  "timing_4207_default": {
+    "main-default:1000:redraw": {
+      "median_ms": 0.775,
+      "runs_ms": [
+        0.802,
+        0.764,
+        0.775
+      ]
+    },
+    "main-default:1000:hover": {
+      "median_ms": 0.954,
+      "runs_ms": [
+        0.98,
+        0.952,
+        0.954
+      ]
+    },
+    "main-default:10000:redraw": {
+      "median_ms": 9.221,
+      "runs_ms": [
+        9.221,
+        9.387,
+        9.181
+      ]
+    },
+    "main-default:10000:hover": {
+      "median_ms": 9.727,
+      "runs_ms": [
+        9.713,
+        9.727,
+        9.807
+      ]
+    },
+    "layer-default:1000:redraw": {
+      "median_ms": 0.351,
+      "runs_ms": [
+        0.351,
+        0.35,
+        0.353
+      ]
+    },
+    "layer-default:1000:hover": {
+      "median_ms": 0.546,
+      "runs_ms": [
+        0.546,
+        0.534,
+        0.546
+      ]
+    },
+    "layer-default:10000:redraw": {
+      "median_ms": 1.942,
+      "runs_ms": [
+        1.942,
+        1.952,
+        1.94
+      ]
+    },
+    "layer-default:10000:hover": {
+      "median_ms": 2.901,
+      "runs_ms": [
+        2.922,
+        2.901,
+        2.793
+      ]
+    }
+  },
+  "callgrind_fast": {
+    "main-fast:1000:redraw": 42416979.25,
+    "main-fast:1000:hover": 46161973.75,
+    "main-fast:10000:redraw": 323599888.625,
+    "main-fast:10000:hover": 352611393.75,
+    "x4206-fast:1000:redraw": 42417395.875,
+    "x4206-fast:1000:hover": 44603600.0,
+    "x4206-fast:10000:redraw": 323601219.25,
+    "x4206-fast:10000:hover": 339464876.125,
+    "layer-fast:1000:redraw": 41982367.0,
+    "layer-fast:1000:hover": 44963720.125,
+    "layer-fast:10000:redraw": 320392895.75,
+    "layer-fast:10000:hover": 335855359.375
+  }
+}

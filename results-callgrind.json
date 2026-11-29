@@ -1,0 +1,16 @@
+{
+  "callgrind_fast": {
+    "main-fast:1000:redraw": 5803816.125,
+    "main-fast:1000:hover": 8503363.75,
+    "main-fast:10000:redraw": 44121137.0,
+    "main-fast:10000:hover": 72507973.625,
+    "x4206-fast:1000:redraw": 5804236.25,
+    "x4206-fast:1000:hover": 6960168.375,
+    "x4206-fast:10000:redraw": 44117335.625,
+    "x4206-fast:10000:hover": 58885045.25,
+    "layer-fast:1000:redraw": 5314303.5,
+    "layer-fast:1000:hover": 7722410.375,
+    "layer-fast:10000:redraw": 40814348.125,
+    "layer-fast:10000:hover": 55333822.5
+  }
+}

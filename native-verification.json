@@ -1,0 +1,220 @@
+{
+  "screenshots": {
+    "main-default:hover-standard": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "main-default-hover-standard.png"
+    },
+    "x4206-default:hover-standard": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "x4206-default-hover-standard.png"
+    },
+    "layer-default:hover-standard": {
+      "window": "0x400001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-default-hover-standard.png"
+    },
+    "layer-fast:hover-standard": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-fast-hover-standard.png"
+    },
+    "main-default:hover-overlap": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "main-default-hover-overlap.png"
+    },
+    "x4206-default:hover-overlap": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "x4206-default-hover-overlap.png"
+    },
+    "layer-default:hover-overlap": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-default-hover-overlap.png"
+    },
+    "layer-fast:hover-overlap": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-fast-hover-overlap.png"
+    },
+    "main-default:dark-zoom-resized": {
+      "window": "0x200001",
+      "width": 1240,
+      "height": 740,
+      "png": "main-default-dark-zoom-resized.png"
+    },
+    "x4206-default:dark-zoom-resized": {
+      "window": "0x200001",
+      "width": 1240,
+      "height": 740,
+      "png": "x4206-default-dark-zoom-resized.png"
+    },
+    "layer-default:dark-zoom-resized": {
+      "window": "0x200001",
+      "width": 1240,
+      "height": 740,
+      "png": "layer-default-dark-zoom-resized.png"
+    },
+    "layer-fast:dark-zoom-resized": {
+      "window": "0x200001",
+      "width": 1240,
+      "height": 740,
+      "png": "layer-fast-dark-zoom-resized.png"
+    },
+    "main-default:reveal-half": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "main-default-reveal-half.png"
+    },
+    "x4206-default:reveal-half": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "x4206-default-reveal-half.png"
+    },
+    "layer-default:reveal-half": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-default-reveal-half.png"
+    },
+    "layer-fast:reveal-half": {
+      "window": "0x200001",
+      "width": 1040,
+      "height": 680,
+      "png": "layer-fast-reveal-half.png"
+    }
+  },
+  "pixel_diffs": {
+    "main-default_vs_x4206-default:hover-standard": 0,
+    "main-default_vs_layer-default:hover-standard": 0,
+    "main-default_vs_x4206-default:hover-overlap": 0,
+    "main-default_vs_layer-default:hover-overlap": 0,
+    "main-default_vs_x4206-default:dark-zoom-resized": 0,
+    "main-default_vs_layer-default:dark-zoom-resized": 0,
+    "main-default_vs_x4206-default:reveal-half": 0,
+    "main-default_vs_layer-default:reveal-half": 0
+  },
+  "native_bench_10k": {
+    "main-default": [
+      {
+        "redraw_median_ms": 80.001,
+        "redraw_p95_ms": 80.016,
+        "hover_median_ms": 80.0,
+        "hover_p95_ms": 80.049,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 80.0,
+        "redraw_p95_ms": 80.057,
+        "hover_median_ms": 79.999,
+        "hover_p95_ms": 80.061,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ],
+    "x4206-default": [
+      {
+        "redraw_median_ms": 80.0,
+        "redraw_p95_ms": 80.102,
+        "hover_median_ms": 80.0,
+        "hover_p95_ms": 80.114,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 80.001,
+        "redraw_p95_ms": 80.239,
+        "hover_median_ms": 80.0,
+        "hover_p95_ms": 80.016,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ],
+    "layer-default": [
+      {
+        "redraw_median_ms": 47.999,
+        "redraw_p95_ms": 48.127,
+        "hover_median_ms": 48.0,
+        "hover_p95_ms": 48.017,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 48.001,
+        "redraw_p95_ms": 48.042,
+        "hover_median_ms": 48.001,
+        "hover_p95_ms": 48.11,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ],
+    "main-fast": [
+      {
+        "redraw_median_ms": 48.001,
+        "redraw_p95_ms": 48.092,
+        "hover_median_ms": 48.001,
+        "hover_p95_ms": 64.001,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 48.002,
+        "redraw_p95_ms": 63.998,
+        "hover_median_ms": 48.0,
+        "hover_p95_ms": 64.004,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ],
+    "x4206-fast": [
+      {
+        "redraw_median_ms": 48.002,
+        "redraw_p95_ms": 64.015,
+        "hover_median_ms": 48.001,
+        "hover_p95_ms": 64.013,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 48.001,
+        "redraw_p95_ms": 63.789,
+        "hover_median_ms": 48.003,
+        "hover_p95_ms": 64.016,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ],
+    "layer-fast": [
+      {
+        "redraw_median_ms": 48.0,
+        "redraw_p95_ms": 48.029,
+        "hover_median_ms": 47.999,
+        "hover_p95_ms": 48.26,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      },
+      {
+        "redraw_median_ms": 47.999,
+        "redraw_p95_ms": 48.012,
+        "hover_median_ms": 48.0,
+        "hover_p95_ms": 48.245,
+        "redraw_frames": 80,
+        "hover_frames": 80
+      }
+    ]
+  }
+}
