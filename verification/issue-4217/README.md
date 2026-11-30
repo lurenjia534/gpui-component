@@ -9,8 +9,8 @@ palettes through the existing Base seams. It does not draw the diagnostic
 effects itself. Captures are 2240 × 880 pixels (a 1120 × 440 logical window).
 
 The before captures use upstream commit
-`c7bdd8a243b06a0649501af4d7bfffef3d63317a`. The after captures use the fix in
-the parent commit of this evidence branch. Both use Rust 1.100.1 and the
+`c7bdd8a243b06a0649501af4d7bfffef3d63317a`. The after captures use fix commit
+`7d8cf32b4f71de675e7aa2c009820d1efc136aa4`. Both use Rust 1.100.1 and the
 repository's locked dependencies, including GPUI Pre 0.3.14.
 
 | Theme | Before | After |
@@ -56,6 +56,9 @@ not Windows/macOS or native desktop interaction coverage.
 
 ## Regression tests
 
+The initial validation below uses upstream `c7bdd8a` and its locked
+dependencies (GPUI Pre 0.3.14 and GPUI Fast 0.1.19).
+
 ```sh
 cargo test --locked -p gpui-base --lib diagnostic_tests
 cargo test --locked -p gpui-base --lib input::element::
@@ -80,6 +83,24 @@ Including `--tests` reports two `redundant_clone` findings in existing tests
 in `resizable/resize_handle.rs` and `text/inline.rs`. The identical command
 reports the same two findings on unchanged upstream source; see
 `clippy-baseline-comparison.json` and the Clippy logs. Absolute checkout paths in saved logs have been replaced with `<checkout>`.
+
+## Upstream 0.12.0 compatibility recheck
+
+While the PR was being prepared, upstream advanced to
+`7fa360ad951364126c9d76b4842e2765b054c19f` (0.12.0), with GPUI Pre 0.3.15
+and GPUI Fast 0.1.20. A separate checkout of that exact upstream commit
+received a cherry-pick of the unchanged PR commit `7d8cf32b4f71de675e7aa2c009820d1efc136aa4`.
+
+The default element group again passes **103/103**. Fast passes **101** with
+the same **4** failures. Restoring the exact 0.12.0 upstream implementation
+produces **99** passes and the identical four failure names and assertion
+values. Both added diagnostic tests pass on both backends. Production-library
+Clippy with warnings denied also passes against 0.12.0; see
+`upstream-012-clippy-lib.txt`.
+
+See `upstream-012-default-tests.txt`, `upstream-012-fast-tests.txt`,
+`upstream-012-fast-baseline.txt` and `upstream-012-fast-comparison.json`.
+The screenshots above remain the original GPUI Pre 0.3.14 captures.
 
 AI assistance: ChatGPT wrote the patch, tests and fixture, performed the
 builds and comparisons, and reviewed the screenshots.

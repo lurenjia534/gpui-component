@@ -8,8 +8,9 @@ GPUI 的 Linux WGPU 离屏渲染器和 Mesa lavapipe。复现程序通过 Base
 截图为 2240 × 880 像素，对应 1120 × 440 的逻辑窗口。
 
 修改前的截图基于上游提交
-`c7bdd8a243b06a0649501af4d7bfffef3d63317a`；修改后的截图使用此证据分支
-父提交中的修复。两者使用 Rust 1.100.1 和仓库锁定的依赖，包括 GPUI Pre 0.3.14。
+`c7bdd8a243b06a0649501af4d7bfffef3d63317a`；修改后的截图使用修复提交
+`7d8cf32b4f71de675e7aa2c009820d1efc136aa4`。两者使用 Rust 1.100.1
+和仓库锁定的依赖，包括 GPUI Pre 0.3.14。
 
 | 主题 | 修改前 | 修改后 |
 | --- | --- | --- |
@@ -52,6 +53,9 @@ cargo run --locked --manifest-path ../gpui-tags-before/Cargo.toml -p gpui-base -
 
 ## 回归测试
 
+以下初次验证使用上游 `c7bdd8a` 和对应的锁定依赖（GPUI Pre 0.3.14、
+GPUI Fast 0.1.19）。
+
 ```sh
 cargo test --locked -p gpui-base --lib diagnostic_tests
 cargo test --locked -p gpui-base --lib input::element::
@@ -74,5 +78,22 @@ cargo test --locked -p gpui-base --lib --no-default-features --features gpui-fas
 既有测试各报告一处 `redundant_clone`。在未修改上游源码上执行相同命令，
 两处报告完全一致，详见 `clippy-baseline-comparison.json` 和 Clippy 日志。
 日志中的绝对检出路径替换为 `<checkout>`。
+
+## 上游 0.12.0 兼容性复测
+
+准备 PR 期间，上游更新到 0.12.0，提交为
+`7fa360ad951364126c9d76b4842e2765b054c19f`，依赖升级到 GPUI Pre 0.3.15
+和 GPUI Fast 0.1.20。另建检出目录，在这个确切版本上应用原样的 PR 提交
+`7d8cf32b4f71de675e7aa2c009820d1efc136aa4` 后重新验证。
+
+默认后端再次 **103/103 通过**；Fast 为 **101 项通过、4 项失败**。
+换回 0.12.0 上游原始实现，同组为 **99 项通过、相同的 4 项失败**，
+失败名称和断言值完全一致。新增的两项诊断测试在两个后端上均通过。
+0.12.0 上的生产库 Clippy（拒绝 warnings）也通过，完整输出见
+`upstream-012-clippy-lib.txt`。
+
+日志和对照结果见 `upstream-012-default-tests.txt`、`upstream-012-fast-tests.txt`、
+`upstream-012-fast-baseline.txt` 和 `upstream-012-fast-comparison.json`。
+上方截图仍为使用 GPUI Pre 0.3.14 生成的原始截图。
 
 AI 协助：ChatGPT 编写补丁、测试和复现程序，执行构建与比较，并检查截图。

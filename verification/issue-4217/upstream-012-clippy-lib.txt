@@ -1,0 +1,64 @@
+warning: unused workspace dependency `errno`
+   --> Cargo.toml:119:1
+    |
+119 | errno = { version = "0.3.14", default-features = false }
+    | ^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `errno`
+warning: unused workspace dependency `gpui-shell`
+  --> Cargo.toml:58:1
+   |
+58 | gpui-shell = { path = "crates/shell", version = "0.12.0", default-features = false }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `gpui-shell`
+warning: unused workspace dependency `story`
+  --> Cargo.toml:60:1
+   |
+60 | story = { path = "crates/story" }
+   | ^^^^^
+   |
+help: consider removing the workspace dependency `story`
+warning: unused workspace dependency `wasm-bindgen`
+   --> Cargo.toml:117:1
+    |
+117 | wasm-bindgen = "0.2.113"
+    | ^^^^^^^^^^^^
+    |
+help: consider removing the workspace dependency `wasm-bindgen`
+warning: unused field `publish` in `workspace.package`
+  --> Cargo.toml:48:1
+   |
+48 | publish = false
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.publish`
+warning: workspace (manifest) generated 5 warnings
+warning: profile package spec `rustybuzz` in profile `dev` did not match any packages
+    Checking read-fonts v0.41.0
+    Checking tiny-skia-path v0.12.0
+    Checking fontdb v0.24.0
+    Checking imagesize v0.15.0
+    Checking base64 v0.23.1
+    Checking gpui-pre-ztracing v0.3.15
+    Checking exr v1.74.2
+   Compiling gpui-pre v0.3.15
+    Checking gpui-pre-util v0.3.15
+    Checking tiny-skia v0.12.0
+    Checking harfrust v0.12.0
+    Checking skrifa v0.44.0
+    Checking gpui-pre-scheduler v0.3.15
+    Checking usvg v0.49.0
+    Checking gpui-pre-collections v0.3.15
+    Checking accesskit v0.25.2
+    Checking gpui-pre-refineable v0.3.15
+    Checking gpui-pre-shared-string v0.3.15
+    Checking image v0.25.10
+    Checking resvg v0.49.0
+    Checking gpui-pre-http-client v0.3.15
+    Checking gpui-pre-sum-tree v0.3.15
+    Checking ttf-parser v0.25.1
+    Checking gpui-base v0.12.0 (<checkout>/crates/base)
+    Finished `dev` profile [unoptimized] target(s) in 28.98s

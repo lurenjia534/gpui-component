@@ -1,0 +1,94 @@
+{
+  "version": "0.12.0",
+  "base": "7fa360ad951364126c9d76b4842e2765b054c19f",
+  "source_pr_commit": "7d8cf32b4f71de675e7aa2c009820d1efc136aa4",
+  "gpui_pre": "0.3.15",
+  "gpui_fast": "0.1.20",
+  "command": "CARGO_PROFILE_DEV_DEBUG=0 CARGO_INCREMENTAL=0 cargo test -p gpui-base --lib --no-default-features --features gpui-fast --locked -j 2 input::element::",
+  "candidate": {
+    "log": "upstream-012-fast-tests.txt",
+    "counts": {
+      "passed": 101,
+      "failed": 4,
+      "ignored": 0,
+      "measured": 0,
+      "filtered_out": 1783
+    },
+    "failures": [
+      {
+        "test": "input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click",
+        "assertion": "assertion `left == right` failed",
+        "left": "[]",
+        "right": "[0]"
+      },
+      {
+        "test": "input::element::tests::active_line_follows_the_input_and_its_menu_focus",
+        "assertion": "assertion `left == right` failed: false",
+        "left": "[]",
+        "right": "[2]"
+      },
+      {
+        "test": "input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates",
+        "assertion": "assertion failed: layout.line_number_width > baseline_width"
+      },
+      {
+        "test": "input::element::tests::overview_ruler_marks_follow_a_left_scrollbar",
+        "assertion": "assertion `left == right` failed",
+        "left": "None",
+        "right": "Some(BottomLeft)"
+      }
+    ],
+    "diagnostic_regression_tests": {
+      "input::element::diagnostic_tests::diagnostic_tags_preserve_syntax_and_severity": "ok",
+      "input::element::diagnostic_tests::overlapping_diagnostic_tags_fade_once_and_keep_other_underlines": "ok"
+    }
+  },
+  "baseline": {
+    "log": "upstream-012-fast-baseline.txt",
+    "counts": {
+      "passed": 99,
+      "failed": 4,
+      "ignored": 0,
+      "measured": 0,
+      "filtered_out": 1783
+    },
+    "failures": [
+      {
+        "test": "input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click",
+        "assertion": "assertion `left == right` failed",
+        "left": "[]",
+        "right": "[0]"
+      },
+      {
+        "test": "input::element::tests::active_line_follows_the_input_and_its_menu_focus",
+        "assertion": "assertion `left == right` failed: false",
+        "left": "[]",
+        "right": "[2]"
+      },
+      {
+        "test": "input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates",
+        "assertion": "assertion failed: layout.line_number_width > baseline_width"
+      },
+      {
+        "test": "input::element::tests::overview_ruler_marks_follow_a_left_scrollbar",
+        "assertion": "assertion `left == right` failed",
+        "left": "None",
+        "right": "Some(BottomLeft)"
+      }
+    ]
+  },
+  "comparison": {
+    "failure_names_and_assertion_values_equal": true,
+    "candidate_additional_passes": 2,
+    "new_diagnostic_tests_pass": true
+  },
+  "baseline_method": "Replaced only crates/base/src/input/base/element.rs with its exact upstream base contents. The new diagnostic_tests.rs remained unreferenced. Restored the exact candidate source after execution.",
+  "worktree_clean": true,
+  "production_clippy": {
+    "command": "source <build-tools>/env.sh && CARGO_TARGET_DIR=<checkout>/target CARGO_PROFILE_DEV_DEBUG=0 CARGO_INCREMENTAL=0 cargo clippy -p gpui-base --lib --locked -j 2 -- -D warnings",
+    "log": "upstream-012-clippy-lib.txt",
+    "exit_code": 0
+  },
+  "integration_commit_local": "560dfea291e26ca6a541b337059bd07c03f52264",
+  "integration_tree": "deff435a7460329e42e6ff2ac2217cc52f0ff973"
+}
