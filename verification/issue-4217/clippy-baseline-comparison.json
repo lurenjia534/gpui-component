@@ -1,0 +1,10 @@
+{
+  "baseline": [
+    "crates/base/src/resizable/resize_handle.rs:1098:50",
+    "crates/base/src/text/inline.rs:2251:50"
+  ],
+  "patched": [
+    "crates/base/src/resizable/resize_handle.rs:1098:50",
+    "crates/base/src/text/inline.rs:2251:50"
+  ]
+}

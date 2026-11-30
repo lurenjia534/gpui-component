@@ -1,0 +1,67 @@
+warning: unused workspace dependency `errno`
+   --> Cargo.toml:119:1
+    |
+119 | errno = { version = "0.3.14", default-features = false }
+    | ^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `errno`
+warning: unused workspace dependency `gpui-shell`
+  --> Cargo.toml:58:1
+   |
+58 | gpui-shell = { path = "crates/shell", version = "0.11.0", default-features = false }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `gpui-shell`
+warning: unused workspace dependency `story`
+  --> Cargo.toml:60:1
+   |
+60 | story = { path = "crates/story" }
+   | ^^^^^
+   |
+help: consider removing the workspace dependency `story`
+warning: unused workspace dependency `wasm-bindgen`
+   --> Cargo.toml:117:1
+    |
+117 | wasm-bindgen = "0.2.113"
+    | ^^^^^^^^^^^^
+    |
+help: consider removing the workspace dependency `wasm-bindgen`
+warning: unused field `publish` in `workspace.package`
+  --> Cargo.toml:48:1
+   |
+48 | publish = false
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.publish`
+warning: workspace (manifest) generated 5 warnings
+    Checking gpui-base v0.11.0 (<checkout>/crates/base)
+error: redundant clone
+    --> crates/base/src/resizable/resize_handle.rs:1098:50
+     |
+1098 |             let workbench_focus = workbench_focus.clone();
+     |                                                  ^^^^^^^^ help: remove this
+     |
+note: this value is dropped without further use
+    --> crates/base/src/resizable/resize_handle.rs:1098:35
+     |
+1098 |             let workbench_focus = workbench_focus.clone();
+     |                                   ^^^^^^^^^^^^^^^
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#redundant_clone
+     = note: requested on the command line with `-D clippy::redundant-clone`
+
+error: redundant clone
+    --> crates/base/src/text/inline.rs:2251:50
+     |
+2251 |                         let expected = text[range.clone()].trim_end_matches('\n');
+     |                                                  ^^^^^^^^ help: remove this
+     |
+note: this value is dropped without further use
+    --> crates/base/src/text/inline.rs:2251:45
+     |
+2251 |                         let expected = text[range.clone()].trim_end_matches('\n');
+     |                                             ^^^^^
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#redundant_clone
+
+error: could not compile `gpui-base` (lib test) due to 2 previous errors

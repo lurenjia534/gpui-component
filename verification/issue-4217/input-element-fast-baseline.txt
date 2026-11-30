@@ -1,0 +1,186 @@
+warning: unused workspace dependency `errno`
+   --> Cargo.toml:119:1
+    |
+119 | errno = { version = "0.3.14", default-features = false }
+    | ^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `errno`
+warning: unused workspace dependency `gpui-shell`
+  --> Cargo.toml:58:1
+   |
+58 | gpui-shell = { path = "crates/shell", version = "0.11.0", default-features = false }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `gpui-shell`
+warning: unused workspace dependency `story`
+  --> Cargo.toml:60:1
+   |
+60 | story = { path = "crates/story" }
+   | ^^^^^
+   |
+help: consider removing the workspace dependency `story`
+warning: unused workspace dependency `wasm-bindgen`
+   --> Cargo.toml:117:1
+    |
+117 | wasm-bindgen = "0.2.113"
+    | ^^^^^^^^^^^^
+    |
+help: consider removing the workspace dependency `wasm-bindgen`
+warning: unused field `publish` in `workspace.package`
+  --> Cargo.toml:48:1
+   |
+48 | publish = false
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.publish`
+warning: workspace (manifest) generated 5 warnings
+   Compiling gpui-base v0.11.0 (<checkout>/crates/base)
+    Finished `test` profile [unoptimized] target(s) in 1m 18s
+     Running unittests src/lib.rs (target/debug/build/gpui-base/f526a9cf86cead1d/out/gpui_base-f526a9cf86cead1d)
+
+running 103 tests
+test input::element::tests::a_gutter_order_lists_every_column_once ... ok
+test input::element::tests::a_click_lands_in_the_text_beside_a_gutter_on_either_side ... ok
+test input::element::tests::a_gutter_on_the_right_leaves_the_text_at_the_left_edge ... ok
+test input::element::tests::a_scrollbar_beside_the_gutter_stays_at_the_outer_edge ... ok
+test input::element::tests::a_spacer_background_stays_on_its_rows_when_scrolled ... ok
+test input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click ... FAILED
+test input::element::tests::a_right_click_on_the_gutter_tells_the_menu_its_row ... ok
+test input::element::tests::an_input_moved_by_its_parent_is_dirty_only_while_focused ... ok
+test input::element::tests::a_textarea_keeps_its_scroll_from_the_area_around_it ... ok
+test input::element::tests::auto_grow_textarea_at_its_cap_does_not_scroll ... ok
+test input::element::tests::ceil_to_device_pixel_never_shrinks ... ok
+test input::element::tests::active_line_follows_the_input_and_its_menu_focus ... FAILED
+test input::element::tests::auto_grow_textarea_past_its_cap_still_scrolls ... ok
+test input::element::tests::default_decoration_collections_address_no_editor ... ok
+test input::element::tests::a_click_lands_on_the_fold_icon_or_the_line_number_in_every_gutter ... ok
+test input::element::tests::displayed_line_number_stays_within_nine_digits ... ok
+test input::element::tests::drawing_an_input_leaves_the_view_around_it_clean ... ok
+test input::element::tests::a_focused_input_reports_a_moved_caret_to_the_platform ... ok
+test input::element::tests::a_tab_indicator_is_clipped_to_its_tab ... ok
+test input::element::tests::fit_content_height_ignores_sub_device_pixel_excess ... ok
+test input::element::tests::focused_input_asks_its_scroll_container_to_reveal_it ... ok
+test input::element::tests::frame_outline_is_continuous_across_different_line_widths ... ok
+test input::element::tests::frame_outline_keeps_horizontal_space_between_the_stroke_and_text ... ok
+test input::element::tests::frame_outline_keeps_its_vertical_edges_inside_the_content_mask ... ok
+test input::element::tests::frame_outline_stroke_is_aligned_to_physical_pixels_at_each_scale_factor ... ok
+test input::element::tests::empty_auto_grow_textarea_fits_its_line_at_fractional_scale ... ok
+test input::element::tests::a_right_gutter_is_mirrored ... ok
+test input::element::tests::aligned_horizontal_scroll_clamps_deferred_targets ... ok
+test input::element::tests::editor_line_number_gutter_resizes_with_document_lines ... ok
+test input::element::tests::geometric_decorations_clip_scrolled_viewport_and_cull_offscreen_ranges ... ok
+test input::element::tests::custom_gutter_gaps_keep_reordered_columns_and_hit_testing_aligned ... ok
+test input::element::tests::deferred_horizontal_scroll_moves_every_caret ... ok
+test input::element::tests::decoration_color_is_stable_across_compositions ... ok
+test input::element::tests::geometric_decorations_track_edits_history_replacement_and_owner_lifetime ... ok
+test input::element::tests::geometric_decorations_project_folds_without_changing_tracked_ranges ... ok
+test input::element::tests::geometric_decorations_include_crlf_boundaries ... ok
+test input::element::tests::bands_and_fold_icons_stand_on_text_rows_only ... ok
+test input::element::tests::gutter_decorations_only_lay_out_the_visible_rows ... ok
+test input::element::tests::gutter_decorations_reserve_a_strip_and_mark_lines_and_boundaries ... ok
+test input::element::tests::gutter_decorations_starting_in_a_fold_mark_its_row_and_the_rest ... ok
+test input::element::tests::geometric_decorations_use_shaped_wrap_boundaries_and_newline_cells ... ok
+test input::element::tests::gutter_icons_keep_to_the_outer_edge_of_a_right_gutter ... ok
+test input::element::tests::hit_test_tells_the_gutter_from_the_text ... ok
+test input::element::tests::indexed_runs_match_a_scan_from_the_first_run ... ok
+test input::element::tests::large_line_count_coordinates_stay_aligned_past_f32_cliff ... ok
+test input::element::tests::later_highlight_layer_wins_over_earlier_one ... ok
+test input::element::tests::gutter_icons_need_a_provider_that_has_them_and_the_line_numbers ... ok
+test input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates ... FAILED
+test input::element::tests::hit_test_puts_a_spacer_row_beside_its_line ... ok
+test input::element::tests::line_number_column_stays_at_three_digits_then_grows_up_to_nine ... ok
+test input::element::tests::multi_line_auto_grow_textarea_does_not_scroll_at_1_2 ... ok
+test input::element::tests::horizontal_scroll_extent_covers_the_widest_laid_out_line ... ok
+test input::element::tests::horizontal_scroll_extent_excludes_placeholder ... ok
+test input::element::tests::horizontal_scroll_is_clamped_before_text_and_caret_layout ... ok
+test input::element::tests::line_backgrounds_are_painted_across_their_rows ... ok
+test input::element::tests::horizontal_scrollbar_does_not_claim_clicks_in_the_right_gutter ... ok
+test input::element::tests::row_reveal_contains_the_whole_row_and_has_a_stable_offset ... ok
+test input::element::tests::line_decorations_are_asked_for_the_visible_rows_on_every_frame ... ok
+test input::element::tests::line_backgrounds_cover_the_bounds_of_their_rows ... ok
+test input::element::tests::overview_ruler_marks_follow_a_left_scrollbar ... FAILED
+test input::element::tests::row_bounds_cover_soft_wrapped_rows_that_are_laid_out ... ok
+test input::element::tests::set_scroll_offset_past_the_end_is_clamped ... ok
+test input::element::tests::overview_ruler_marks_follow_edits_folds_and_new_decorations ... ok
+test input::element::tests::overview_ruler_marks_follow_the_content_height_and_merge ... ok
+test input::element::tests::rows_below_a_multiline_inline_completion_are_bounded_where_painted ... ok
+test input::element::tests::set_scroll_offset_past_the_end_is_clamped_in_a_code_editor ... ok
+test input::element::tests::test_align_runs_to_char_boundaries ... ok
+test input::element::tests::test_clip_styles_to_ranges ... ok
+test input::element::tests::test_decorations_override_syntax_highlights ... ok
+test input::element::tests::test_editor_gutter_covers_the_complete_fixed_column ... ok
+test input::element::tests::test_editor_scrollbar_layout_on_the_left_covers_the_gutter ... ok
+test input::element::tests::test_editor_scrollbar_layout_uses_current_scroll_size ... ok
+test input::element::tests::test_empty_bottom_height_code_editor_default ... ok
+test input::element::tests::test_empty_bottom_height_explicit_row_count ... ok
+test input::element::tests::test_empty_bottom_height_outside_code_editor ... ok
+test input::element::tests::test_first_decoration_collection_has_precedence ... ok
+test input::element::tests::test_masked_ime_underline_splits_on_mask_char_boundaries ... ok
+test input::element::tests::test_placeholder_line_runs ... ok
+test input::element::tests::test_plain_text_decorations_include_unstyled_gaps ... ok
+test input::element::tests::test_runs_for_range ... ok
+test input::element::tests::test_split_run_applies_ime_underline_without_highlighting ... ok
+test input::element::tests::test_split_runs_by_bg_segments ... ok
+test input::element::tests::test_split_runs_preserve_ime_underline_across_highlight_boundaries ... ok
+test input::element::tests::test_vertical_scroll_offset_is_clamped_to_current_viewport ... ok
+test input::element::tests::scroll_bounce_keeps_the_scrollbar_viewport_fixed ... ok
+test input::element::tests::scrollbar_renderer_receives_the_editors_scroll_range ... ok
+test input::element::tests::selection_paths_follow_the_input_and_its_menu_focus ... ok
+test input::element::tests::ranges_are_laid_out_on_text_rows_only ... ok
+test input::element::tests::spacers_beside_a_right_gutter_and_a_left_scroll_bar ... ok
+test input::element::tests::spacers_are_asked_for_when_the_rows_move ... ok
+test input::element::tests::text_origin_offset_tracks_rendered_gutter_and_scrolling ... ok
+test input::element::tests::the_caret_and_the_ime_bounds_follow_the_text_beside_a_right_gutter ... ok
+test input::element::tests::the_display_row_map_is_what_the_layout_draws ... ok
+test input::element::tests::spacer_rows_are_display_rows_that_push_every_row_below_them ... ok
+test input::element::tests::the_display_map_version_moves_with_the_wrap_width ... ok
+test input::element::tests::undersized_row_reveal_aligns_the_start_without_oscillating ... ok
+test input::element::tests::the_gutter_decoration_strip_is_a_gutter_column ... ok
+test input::element::tests::the_text_is_clipped_to_its_side_of_the_gutter ... ok
+test input::element::tests::the_gutter_order_counts_from_the_text ... ok
+test input::element::tests::the_caret_and_a_click_never_stand_on_a_spacer_row ... ok
+test input::element::tests::the_text_keeps_clear_of_a_scrollbar_on_the_left ... ok
+test input::element::tests::the_text_keeps_clear_of_the_whole_track_of_a_scrollbar_on_the_left ... ok
+test input::element::tests::gutter_icons_have_a_column_left_of_the_line_numbers ... ok
+
+failures:
+
+---- input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click stdout ----
+
+thread 'input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click' (72) panicked at crates/base/src/input/base/element.rs:8812:13:
+assertion `left == right` failed
+  left: []
+ right: [0]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- input::element::tests::active_line_follows_the_input_and_its_menu_focus stdout ----
+
+thread 'input::element::tests::active_line_follows_the_input_and_its_menu_focus' (81) panicked at crates/base/src/input/base/element.rs:7188:17:
+assertion `left == right` failed: false
+  left: []
+ right: [2]
+
+---- input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates stdout ----
+
+thread 'input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates' (113) panicked at crates/base/src/input/base/element.rs:7655:21:
+assertion failed: layout.line_number_width > baseline_width
+
+---- input::element::tests::overview_ruler_marks_follow_a_left_scrollbar stdout ----
+
+thread 'input::element::tests::overview_ruler_marks_follow_a_left_scrollbar' (128) panicked at crates/base/src/input/base/element.rs:9081:9:
+assertion `left == right` failed
+  left: None
+ right: Some(BottomLeft)
+
+
+failures:
+    input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click
+    input::element::tests::active_line_follows_the_input_and_its_menu_focus
+    input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates
+    input::element::tests::overview_ruler_marks_follow_a_left_scrollbar
+
+test result: FAILED. 99 passed; 4 failed; 0 ignored; 0 measured; 1783 filtered out; finished in 1.46s
+
+error: test failed, to rerun pass `-p gpui-base --lib`

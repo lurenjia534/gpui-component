@@ -1,0 +1,34 @@
+{
+  "light": {
+    "image_size": [
+      2240,
+      880
+    ],
+    "changed_pixels_by_row": {
+      "ordinary": 0,
+      "untagged_hint": 0,
+      "unnecessary_hint": 4586,
+      "deprecated_hint": 1117,
+      "deprecated_warning": 260,
+      "both_tags": 4737,
+      "overlapping_unnecessary": 4301,
+      "untagged_error": 0
+    }
+  },
+  "dark": {
+    "image_size": [
+      2240,
+      880
+    ],
+    "changed_pixels_by_row": {
+      "ordinary": 0,
+      "untagged_hint": 0,
+      "unnecessary_hint": 4586,
+      "deprecated_hint": 1117,
+      "deprecated_warning": 260,
+      "both_tags": 4737,
+      "overlapping_unnecessary": 4301,
+      "untagged_error": 0
+    }
+  }
+}

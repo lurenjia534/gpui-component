@@ -1,0 +1,123 @@
+warning: unused workspace dependency `errno`
+   --> Cargo.toml:119:1
+    |
+119 | errno = { version = "0.3.14", default-features = false }
+    | ^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `errno`
+warning: unused workspace dependency `gpui-shell`
+  --> Cargo.toml:58:1
+   |
+58 | gpui-shell = { path = "crates/shell", version = "0.11.0", default-features = false }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `gpui-shell`
+warning: unused workspace dependency `story`
+  --> Cargo.toml:60:1
+   |
+60 | story = { path = "crates/story" }
+   | ^^^^^
+   |
+help: consider removing the workspace dependency `story`
+warning: unused workspace dependency `wasm-bindgen`
+   --> Cargo.toml:117:1
+    |
+117 | wasm-bindgen = "0.2.113"
+    | ^^^^^^^^^^^^
+    |
+help: consider removing the workspace dependency `wasm-bindgen`
+warning: unused field `publish` in `workspace.package`
+  --> Cargo.toml:48:1
+   |
+48 | publish = false
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.publish`
+warning: workspace (manifest) generated 5 warnings
+    Checking smallvec v1.15.2
+    Checking bytemuck v1.25.2
+   Compiling rustix v1.1.4
+    Checking parking_lot_core v0.9.12
+    Checking arrayvec v0.7.8
+    Checking futures-sink v0.3.34
+    Checking linux-raw-sys v0.12.1
+    Checking parking_lot v0.12.5
+   Compiling zvariant_utils v4.2.0
+    Checking hashbrown v0.17.1
+    Checking indexmap v2.14.1
+   Compiling zvariant_derive v5.15.0
+    Checking futures-channel v0.3.34
+   Compiling getrandom v0.4.3
+    Checking futures-util v0.3.34
+    Checking polling v3.11.0
+    Checking async-io v2.6.0
+    Checking tracing v0.1.44
+    Checking serde_json v1.0.151
+    Checking icu_normalizer v2.4.0
+    Checking polycool v0.4.0
+    Checking percent-encoding v2.3.2
+    Checking either v1.18.0
+    Checking kurbo v0.13.1
+   Compiling cc v1.2.67
+    Checking string_cache v0.8.9
+    Checking tiny-skia-path v0.11.4
+    Checking form_urlencoded v1.2.2
+   Compiling zvariant v5.15.0
+    Checking uuid v1.26.0
+    Checking idna_adapter v1.2.2
+    Checking futures-executor v0.3.34
+    Checking async-signal v0.2.14
+    Checking half v2.7.1
+    Checking num-complex v0.4.6
+    Checking byteorder v1.5.0
+    Checking pulp v0.22.3
+   Compiling zbus_names v4.3.4
+    Checking rustybuzz v0.20.1
+   Compiling embed-resource v3.0.11
+    Checking hash32 v0.3.1
+    Checking markup5ever v0.12.1
+    Checking async-process v2.5.0
+    Checking futures v0.3.34
+    Checking idna v1.1.0
+    Checking svgtypes v0.16.1
+    Checking rayon v1.12.0
+    Checking usvg v0.46.0
+    Checking exr v1.74.2
+    Checking gpui-pre-ztracing v0.3.14
+    Checking serde_urlencoded v0.7.1
+    Checking schemars v1.2.2
+    Checking tiff v0.11.3
+    Checking flume v0.12.0
+    Checking tiny-skia v0.11.4
+    Checking url v2.5.8
+    Checking heapless v0.9.3
+   Compiling gpui-pre v0.3.14
+   Compiling zbus_macros v5.19.0
+    Checking lyon_geom v1.0.19
+    Checking qoi v0.4.1
+    Checking rgb v0.8.53
+    Checking gpui-pre-scheduler v0.3.14
+    Checking gpui-pre-collections v0.3.14
+    Checking accesskit v0.24.1
+    Checking gpui-pre-shared-string v0.3.14
+    Checking resvg v0.46.0
+    Checking image v0.25.10
+    Checking zbus v5.19.0
+    Checking lyon_path v1.0.19
+    Checking gpui-pre-http-client v0.3.14
+    Checking icu_segmenter v2.4.0
+    Checking gpui-pre-sum-tree v0.3.14
+    Checking html5ever v0.27.0
+    Checking xml5ever v0.18.1
+    Checking itertools v0.14.0
+    Checking async-net v2.0.0
+    Checking taffy v0.15.0
+    Checking raw-window-handle v0.6.2
+    Checking lsp-types v0.97.0
+    Checking smol v2.0.2
+    Checking markup5ever_rcdom v0.3.0
+    Checking ashpd v0.13.13
+    Checking gpui-base v0.11.0 (<checkout>/crates/base)
+    Finished `dev` profile [unoptimized] target(s) in 37.45s

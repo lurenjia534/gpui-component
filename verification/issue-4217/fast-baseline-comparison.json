@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "summary": "test result: FAILED. 99 passed; 4 failed; 0 ignored; 0 measured; 1783 filtered out; finished in 1.46s",
+    "failed_tests": [
+      "input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click",
+      "input::element::tests::active_line_follows_the_input_and_its_menu_focus",
+      "input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates",
+      "input::element::tests::overview_ruler_marks_follow_a_left_scrollbar"
+    ]
+  },
+  "patched": {
+    "summary": "test result: FAILED. 101 passed; 4 failed; 0 ignored; 0 measured; 1783 filtered out; finished in 1.52s",
+    "failed_tests": [
+      "input::element::tests::a_folded_line_shows_its_placeholder_right_after_the_text_and_unfolds_on_click",
+      "input::element::tests::active_line_follows_the_input_and_its_menu_focus",
+      "input::element::tests::gutter_typography_updates_wrapping_scrollbars_and_pointer_coordinates",
+      "input::element::tests::overview_ruler_marks_follow_a_left_scrollbar"
+    ]
+  }
+}
